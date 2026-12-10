@@ -11,7 +11,7 @@ Leveraging my professional background in **Economics (including Advanced Mathema
 
 ## 🛠 Hard Skills
 
-*   **Frontend:** HTML5, CSS3 / SASS, JavaScript (ES6+), TypeScript, React, Redux Toolkit
+*   **Frontend:** HTML5, CSS3 / SASS, JavaScript, TypeScript, React, Redux Toolkit, RTK-Query, ZOD
 *   **Animation & Design:** GSAP, Figma, Mobile-first approach
 *   **Backend & DB:** Node.js, Express.js, MongoDB
 *   **Architecture & Testing:** Feature-Sliced Design (FSD), Manual Testing
@@ -26,7 +26,7 @@ A lightweight web application designed for quick recipe discovery and minimal-ef
 *   **Key Features:** High performance, clean code, and blazing fast media assets loading optimized via Cloudinary cloud image storage.
 *   **Demo:** [lazy-cooking.netlify.app](https://lazy-cooking.netlify.app/)
 *   **Code:** [github.com/pusliaMary/Easy-cooking-frontend](https://github.com/pusliaMary/Easy-cooking-frontend.git)
-*   **Stack:** HTML/SASS, JS, <b>REACT</b>, <b>Redux Toolkit</b>, <b>FSD</b>, Mobile-first, <b>Node.js</b>, <b>MongoDB</b>
+*   **Stack:** HTML/SASS, TS, <b>REACT</b>, <b>Redux Toolkit</b>, <b>FSD</b>, Mobile-first, <b>Node.js</b>, <b>MongoDB</b>, ZOD
 
 ### 🎨 [Portfolio Designer (Olesya Martin)](https://designer-olesya-martin.netlify.app/)
 A commercial portfolio application developed for a professional designer.
