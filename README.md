@@ -1,109 +1,51 @@
-# 👩‍💻 Maria | Frontend & Fullstack (Node.js) Developer
+👩‍💻 Maria | Frontend & Fullstack Developer (React / TypeScript / Node.js)
 
-Hi there! My name is Maria. I build responsive, high-performance web applications with a strong emphasis on clean code, modern architecture, and thoughtful UX/UI.
+Hi! I'm Maria, a Fullstack Developer with commercial development experience in frontend (React, TypeScript, RTK Query) and  backend - Node.js (now learning SQL). Skilled in building interfaces, scalable architecture, developing backend services from scratch. Additional background in manual QA and a Master's degree in Finance (with a focus on higher mathematics and investments).
+🌐 Portfolio: https://portfolio-maria-prusakova.netlify.app/
+💼 Open to: Remote, Hybrid, On-site (Relocation-ready)
 
-Leveraging my professional background in **Economics (including Advanced Mathematics)** and **Law**, I am highly skilled at deeply analyzing complex requirements, structuring robust business logic, and approaching architectural design systematically. I am proactive in making decisions, taking full responsibility for results and team outcomes, and I maintain high emotional stability in any crisis situation.
+🛠 Tech Stack
 
-## My portfolio
+• Frontend: JavaScript (ES6+), TypeScript, React, Redux Toolkit, RTK Query, Next.js (in progress), HTML5, CSS3 (SASS), Mobile-first, Feature-Sliced Design (FSD)
+• Backend & Databases: Node.js, Express.js, REST API (multipart/form-data), Zod, JWT (jose), XSS & CSRF protection, MongoDB, Cloudinary, SQL (in progress)
+• Tools & QA: Git, Husky, Commitlint, Figma, DevTools, Manual QA, Code Review, Team Coordination
 
-### https://portfolio-maria-prusakova.netlify.app/
----
+🚀 Featured Fullstack Projects
 
-## 🛠 Hard Skills
 
-*   **Frontend:** HTML5, CSS3 / SASS, JavaScript, TypeScript, React, Redux Toolkit, RTK-Query, ZOD
-*   **Animation & Design:** GSAP, Figma, Mobile-first approach
-*   **Backend & DB:** Node.js, Express.js, MongoDB
-*   **Architecture & Testing:** Feature-Sliced Design (FSD), Manual Testing
-*   **Actively Learning:** Flutter / Dart, SQL, Next.js, Test Automation (Python)
+🎨 Olesya Martin Interior Design — Portfolio & Admin CMS (Commercial Internship)
 
----
+Role: Fullstack Developer / Intern Team Lead (coordinated a team of 4 developers)
+• Highlights: Built the client-side portfolio gallery with pagination and a private admin CRUD dashboard using React, Redux Toolkit & RTK Query (with automated cache invalidation). Rebuilt the server from scratch in Node.js (Express), migrating auth to modern JWT (jose) with HttpOnly / SameSite cookies, Cloudinary media optimization, and MongoDB persistence with local fallback.
+• 🔗 Live Demo: https://designer-olesya-martin.netlify.app/
+• 💻 Code: https://github.com/pusliaMary/Designer-frontend | https://github.com/pusliaMary/Designer-backend
 
-## 🚀 My Projects
+🍳 Easy Cooking — Low-Cognitive-Load Meal Planner
 
-### 🍳 [Lazy Cooking](https://lazy-cooking.netlify.app/)
-A lightweight web application designed for quick recipe discovery and minimal-effort meal cooking.
-*   **Key Features:** High performance, clean code, and blazing fast media assets loading optimized via Cloudinary cloud image storage.
-*   **Demo:** [lazy-cooking.netlify.app](https://lazy-cooking.netlify.app/)
-*   **Code:** [github.com/pusliaMary/Easy-cooking-frontend](https://github.com/pusliaMary/Easy-cooking-frontend.git)
-*   **Stack:** HTML/SASS, TS, <b>REACT</b>, <b>Redux Toolkit</b>, <b>FSD</b>, Mobile-first, <b>Node.js</b>, <b>MongoDB</b>, ZOD
+Role: Fullstack Developer
+• Highlights: Created a fullstack meal-planning app featuring multi-criteria recipe filtering, automated shopping list generation, step-by-step cooking guides, and an admin CRUD panel. Implemented stateless JWT (jose) authentication via HttpOnly cookies, global error handling, and Cloudinary media delivery.
+• 🔗 Live Demo: https://lazy-cooking.netlify.app/
+• 💻 Code: https://github.com/pusliaMary/Easy-cooking-frontend | https://github.com/pusliaMary/Easy-cooking-backend
 
-### 🎨 [Portfolio Designer (Olesya Martin)](https://designer-olesya-martin.netlify.app/)
-A commercial portfolio application developed for a professional designer.
-*   **Key Features:** Complex user experience logic implemented seamlessly in the gallery and portfolio views. Features a secure, authenticated admin dashboard enabling the owner to fully manage all content.
-*   **Demo:** [designer-olesya-martin.netlify.app](https://designer-olesya-martin.netlify.app/)
-*   **Code:** [github.com/pusliaMary/Designer-frontend](https://github.com/pusliaMary/Designer-frontend.git)
-*   **Stack:** HTML, CSS(SASS), JS, <b>REACT</b>, <b>Redux Toolkit</b>, Backend (<b>Node.js + MongoDB</b>)
+💡 Other Frontend Projects
 
-### 🌱 [EcoStore & EcoEducationPlatform](https://shop-eco-friendly.netlify.app/)
-A comprehensive educational eco-platform built to empower individuals to measure and reduce their ecological footprint.
-*   **Key Features:** Dynamic ecological breakdown modules, empirical and practical green lifestyle solutions, in perspective - eco-store and an interactive video game concept upcoming.
-*   **Demo:** [shop-eco-friendly.netlify.app](https://shop-eco-friendly.netlify.app/)
-*   **Code:** [github.com/pusliaMary/EcoStore](https://github.com/pusliaMary/EcoStore.git)
-*   **Stack:** HTML, CSS, JS, <b>REACT</b>, <b>Redux Toolkit</b>, GSAP
+• Couple Investment (Live) — Long-term compound interest and shared capital investment calculator (React, JavaScript, GSAP).
+• EcoStore (Live) — Ecological footprint platform and green lifestyle showcase (React, Redux Toolkit, GSAP).
+• Progress (Live) — Personal productivity and long-term goal tracker (JavaScript, HTML5, CSS3, GSAP).
 
-### 🎯 [Self-Accountability App (Progress)](https://progress-accountability.netlify.app/EasyMode)
-A personal productivity and awareness tracker designed to facilitate structured life planning—ranging from straightforward daily to-do checklists to broad, long-term personal strategy management.
-*   **Demo:** [progress-accountability.netlify.app/EasyMode](https://progress-accountability.netlify.app/EasyMode)
-*   **Code:** [github.com/pusliaMary/Progress](https://github.com/pusliaMary/Progress.git)
-*   **Stack:** HTML, CSS, JS, GSAP
+🎯 Current Focus & Learning Roadmap
 
-### 📈 [Personal Investment App (Couple Investment)](https://couple-investment.netlify.app/)
-A financial investment tracker built to visually demonstrate the massive compounding potential of shared long-term capital investments. Try calculating across a 12+ year horizon to see the inflection point where accumulated interest surpasses actual out-of-pocket contributions.
-*   **Demo:** [couple-investment.netlify.app](https://couple-investment.netlify.app/)
-*   **Code:** [github.com/pusliaMary/Couple-Investment](https://github.com/pusliaMary/Couple-Investment.git)
-*   **Stack:** HTML, CSS, JS, <b>REACT</b>, GSAP</p>
+• Relational Databases & Architecture: Deepening SQL / PostgreSQL skills and applying Clean Architecture / DDD principles in Node.js / Algorithms and Data Structures.
+• Modern Fullstack & Testing: Expanding Next.js expertise and building end-to-end test automation with Python & Playwright.
 
----
+🗣 Languages
 
-## 🎯 Strategic Learning Roadmap (2026–2027)
+• Russian: Native
+• English: B2–C1 (Upper-Intermediate — fluent with technical documentation and team collaboration)
+• French: A1
 
-```mermaid
-graph TD
-    A["📂 Phase 1: Backend & SQL"] --> B["🐍 Phase 2: Flutter/Dart & Next.js & Python, AQA"]
-    B --> C["🎮 Phase 4: Gamification & 3D"]
-    classDef default fill:#1f242c,stroke:#388bfd,stroke-width:2px,color:#fff;
-    class A,B,C,D default;
-```
+📬 Connect with Me
 
-### 🗓 Phase 1: Advanced Backend & Relational Databases (Focus: Months 3–6)
-*   **Technologies:** SQL, Clean Architecture (Clean Architecture / DDD in Node.js ecosystems)
-*   **Hands-on Application:** Migrate underlying database schemas for `Couple Investment` and `Progress` from MongoDB to PostgreSQL to guarantee strict relational data integrity. Cover all financial calculation logic with robust unit tests.
-
-### 🐍 Phase 2: Mobile Development & Python, Automation (Focus: Months 3–6)
-*   **Technologies:** Dart & Flutter, Next.js, Python, PyTest, Playwright.
-*   **Hands-on Application:** Re-engineer the mobile app for `Lazy Cooking` using Flutter with an emphasis on smooth, native UI transitions. Populating the app with cooking recipes tailored around a "monkey task" methodology — meaning you receive your food delivery, put on your headphones or a movie, and cook via super straightforward steps accessible even to monkey
-
-### 🎮 Parallel Track: Gamification & Rich UI Animations
-*   **Technologies:** WebGL, Three.js, Phaser.js, PixiJS, React Three Fiber (R3F) (Focus: Horizon 2026)
-*   **Hands-on Application:** Design and program a fully functional, highly engaging 2D Canvas or 3D interactive web game mapped to eco-education targets inside the `EcoStore` application ecosystem.
-
----
-
-## 📈 Progress Checklist
-
-- [x] Foundation Fullstack Stack (HTML5, CSS3/SASS, JS, React/Redux Toolkit, Node.js, Express, MongoDB)
-- [x] Feature-Sliced Design (FSD) Architectural Methodology
-- [ ] Advanced SQL Querying & Relational Database Design (PostgreSQL)
-- [ ] End-to-End Browser Automation (Python + Playwright)
-- [ ] Cross-Platform Mobile Software Engineering (Flutter)
-- [ ] Interactive 3D Web Rendering (Three.js / Canvas API)
-
----
-
-## 🧠 Soft Skills & Core Traits
-*   High learning velocity, acute analytical mindset, and a genuine passion for dissecting complex engineering bottlenecks.
-*   Reasoned, objective decision-making paired with a natural accountability for team velocity and delivery metrics.
-*   Proven leadership experience managing diverse groups of individuals (outside the traditional tech environment).
-*   Empathic, resilient, persistently curious, optimistic, and highly grounded during tight deployment sprints or live incidents.
-
-## 🗣 Languages
-*   **Russian:** Native speaker
-*   **English:** B2 / C1 (Proficient—full capacity for reading technical specs, technical writing, and live business collaboration)
-*   **French:** A1 (Basic introductory communication)
-
-## 📬 Connect with me
-*   **Email:** pusliaprus@gmail.com
-*   **Telegram:** https://t.me/mashaavdp
-*   **GitHub:** https://github.com/pusliaMary
-*   **Portfolio:** https://portfolio-maria-prusakova.netlify.app/
+• Email: pusliaprus@gmail.com
+• Telegram: @mashaavdp
+• Portfolio: https://portfolio-maria-prusakova.netlify.app/
