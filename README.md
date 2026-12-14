@@ -1,8 +1,8 @@
 # Maria | Frontend & Fullstack Developer (React / TypeScript / Node.js)
 
 Hi! I'm Maria, a Fullstack Developer with commercial development experience in frontend (React, TypeScript, RTK Query) and  backend - Node.js (now learning SQL). Skilled in building interfaces, scalable architecture, developing backend services from scratch. Additional background in manual QA and a Master's degree in Finance (with a focus on higher mathematics and investments).
- - ** 🌐Portfolio: https://portfolio-maria-prusakova.netlify.app/
- - ** 💼Open to: Remote, Hybrid, On-site (Relocation-ready)
+ - 🌐Portfolio: https://portfolio-maria-prusakova.netlify.app/
+ - 💼Open to: Remote, Hybrid, On-site (Relocation-ready)
 
 ## 🛠 Tech Stack
 
