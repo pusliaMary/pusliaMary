@@ -16,7 +16,7 @@ Hi! I'm Maria, a Fullstack Developer with commercial development experience in f
 ##🎨 Olesya Martin Interior Design — Portfolio & Admin CMS (Commercial Internship)
 
 Role: Fullstack Developer / Intern Team Lead (coordinated a team of 4 developers)
-- ** Highlights: Built the client-side portfolio gallery with pagination and a private admin CRUD dashboard using React, Redux Toolkit & RTK Query (with automated cache invalidation). Rebuilt the server from scratch in Node.js (Express), migrating auth to modern JWT (jose) with HttpOnly / SameSite cookies, Cloudinary media optimization, and MongoDB persistence with local fallback.
+- ** Highlights: ** Built the client-side portfolio gallery with pagination and a private admin CRUD dashboard using React, Redux Toolkit & RTK Query (with automated cache invalidation). Rebuilt the server from scratch in Node.js (Express), migrating auth to modern JWT (jose) with HttpOnly / SameSite cookies, Cloudinary media optimization, and MongoDB persistence with local fallback.
 - **  🔗 Live Demo: https://designer-olesya-martin.netlify.app/
 - **  💻 Code: https://github.com/pusliaMary/Designer-frontend | https://github.com/pusliaMary/Designer-backend
 
