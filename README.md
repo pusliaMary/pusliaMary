@@ -1,14 +1,14 @@
 # Maria | Frontend & Fullstack Developer (React / TypeScript / Node.js)
 
 Hi! I'm Maria, a Fullstack Developer with commercial development experience in frontend (React, TypeScript, RTK Query) and  backend - Node.js (now learning SQL). Skilled in building interfaces, scalable architecture, developing backend services from scratch. Additional background in manual QA and a Master's degree in Finance (with a focus on higher mathematics and investments).
- - 🌐Portfolio: https://portfolio-maria-prusakova.netlify.app/
- - 💼Open to: Remote, Hybrid, On-site (Relocation-ready)
+  🌐Portfolio: https://portfolio-maria-prusakova.netlify.app/
+  💼Open to: Remote, Hybrid, On-site (Relocation-ready)
 
 ## 🛠 Tech Stack
 
-** Frontend: JavaScript (ES6+), TypeScript, React, Redux Toolkit, RTK Query, Next.js (in progress), HTML5, CSS3 (SASS), Mobile-first, Feature-Sliced Design (FSD)
-** Backend & Databases: Node.js, Express.js, REST API (multipart/form-data), Zod, JWT (jose), XSS & CSRF protection, MongoDB, Cloudinary, SQL (in progress)
-** Tools & QA: Git, Husky, Commitlint, Figma, DevTools, Manual QA, Code Review, Team Coordination
+- ** Frontend: JavaScript (ES6+), TypeScript, React, Redux Toolkit, RTK Query, Next.js (in progress), HTML5, CSS3 (SASS), Mobile-first, Feature-Sliced Design (FSD)
+- ** Backend & Databases: Node.js, Express.js, REST API (multipart/form-data), Zod, JWT (jose), XSS & CSRF protection, MongoDB, Cloudinary, SQL (in progress)
+- ** Tools & QA: Git, Husky, Commitlint, Figma, DevTools, Manual QA, Code Review, Team Coordination
 
 ## 🚀 Featured Fullstack Projects
 
