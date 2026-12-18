@@ -9,9 +9,9 @@ Fullstack Developer building React interfaces and Node.js services. Master's in 
 
 ## 🛠 Tech Stack
 
-- **Frontend:** JS (ES6+), TypeScript, React, Redux Toolkit, RTK Query, SASS, FSD
-- **Backend:** Node.js, Express, REST API, Zod, JWT (jose), MongoDB, Cloudinary, SQL (entry level)
-- **Tools:** Git, Husky, Commitlint, Figma, Manual QA, Team Coordination
+- **Frontend:** JS (ES6+), TypeScript, React, Redux Toolkit, RTK Query, SASS, FSD, Next (in progress)
+- **Backend:** Node.js, Express, REST API, Zod, JWT (jose), MongoDB, Cloudinary, SQL (entry level), Postgre (in progress)
+- **Tools:** Git, Husky, Commitlint, Figma, Manual QA, Team Coordination, AI Agents & Orchestration (in progress)
 
 ---
 
@@ -41,6 +41,7 @@ Fullstack Developer building React interfaces and Node.js services. Master's in 
 ## 🎯 Current Focus
 - Deepening **SQL / PostgreSQL** and Clean Architecture in Node.js
 - Building **Next.js** apps and automated tests (**Python + Playwright**)
+- Exploring AI Agents, multi-agent orchestration, and evaluation harnesses (Evals / Guardrails)
 
 ---
 
